@@ -17,6 +17,8 @@ namespace GeometricShapes
             Console.WriteLine($"Длина окружности: {l}");
             s = Math.PI * Math.Pow(r, 2);
             Console.WriteLine($"Площадь кругу: {s}");
+            v = 4.0 / 3.0 * Math.PI * Math.Pow(r, 3);
+            Console.WriteLine($"Объём круга: {v}");
         }
     }
 }
