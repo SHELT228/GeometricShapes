@@ -27,6 +27,7 @@ namespace GeometricShapes
             Console.WriteLine("Введите сторону b");
             b = double.Parse(Console.ReadLine());
             Console.WriteLine("Периметр прямоугольника: ", 2 * (a + b));
+            Console.WriteLine("Площадь прямоугольника: ", a * b);
         }
     }
 }
