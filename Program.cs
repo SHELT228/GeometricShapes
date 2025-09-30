@@ -19,6 +19,14 @@ namespace GeometricShapes
             Console.WriteLine($"Площадь кругу: {s}");
             v = 4.0 / 3.0 * Math.PI * Math.Pow(r, 3);
             Console.WriteLine($"Объём круга: {v}");
+
+
+            double a, b;
+            Console.WriteLine("Введите сторону a");
+            a = double.Parse(Console.ReadLine());
+            Console.WriteLine("Введите сторону b");
+            b = double.Parse(Console.ReadLine());
+            Console.WriteLine("Периметр прямоугольника: ", 2 * (a + b));
         }
     }
 }
