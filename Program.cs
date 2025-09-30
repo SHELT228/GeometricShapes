@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace GeometricShapes
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            double r, s, l, v;
+            Console.WriteLine("Введите радиус");
+            r = double.Parse(Console.ReadLine());
+            l = 2 * Math.PI * r;
+            Console.WriteLine($"Длина окружности: {l}");
+            
+        }
+    }
+}

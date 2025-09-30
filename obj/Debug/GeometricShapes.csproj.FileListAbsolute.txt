@@ -1,0 +1,7 @@
+C:\Users\Илья\source\repos\GeometricShapes\GeometricShapes\bin\Debug\GeometricShapes.exe.config
+C:\Users\Илья\source\repos\GeometricShapes\GeometricShapes\bin\Debug\GeometricShapes.exe
+C:\Users\Илья\source\repos\GeometricShapes\GeometricShapes\bin\Debug\GeometricShapes.pdb
+C:\Users\Илья\source\repos\GeometricShapes\GeometricShapes\obj\Debug\GeometricShapes.csproj.AssemblyReference.cache
+C:\Users\Илья\source\repos\GeometricShapes\GeometricShapes\obj\Debug\GeometricShapes.csproj.CoreCompileInputs.cache
+C:\Users\Илья\source\repos\GeometricShapes\GeometricShapes\obj\Debug\GeometricShapes.exe
+C:\Users\Илья\source\repos\GeometricShapes\GeometricShapes\obj\Debug\GeometricShapes.pdb
